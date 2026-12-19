@@ -3,7 +3,7 @@
 Oracle 19c CDB/PDB database consolidation for a manufacturing company using Python, Data Pump, RMAN and Streamlit.
 
 > Academic project — Database Administration, Project 18
-> Team: [Student 1] · [Student 2] — Supervised by [Supervisor]
+> Team: Igueder Salma, Qassid Basma — Supervised by pr.Younes Khourdifi
 
 ---
 
